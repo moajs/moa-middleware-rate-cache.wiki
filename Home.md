@@ -1,5 +1,7 @@
 Welcome to the moa-middleware-rate-cache wiki!
 
+use in moajs project
+
 ```
 // rate-cache
 var redis = require('../../../config/redis')();
